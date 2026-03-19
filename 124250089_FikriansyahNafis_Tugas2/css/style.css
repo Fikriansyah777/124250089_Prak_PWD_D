@@ -1,0 +1,111 @@
+/* Variables */
+:root {
+    --primary-bg: #0f172a;
+    --accent-color: #38bdf8;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --text-muted: #94a3b8;
+}
+
+body {
+    /* Gabungkan warna cadangan dan gambar dalam satu baris */
+    background: url('../css/assets/bg.jpg') no-repeat center center fixed, var(--primary-bg);
+    
+    /* Pastikan gambar menutupi layar */
+    background-size: cover !important;
+    
+    /* Sisanya tetap sama */
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #ffffff;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Navbar Upgrade */
+.navbar {
+    backdrop-filter: blur(15px);
+    background: rgba(15, 23, 42, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--accent-color) !important;
+}
+
+/* Hero Section */
+.hero {
+    padding: 160px 0 100px;
+
+    position: relative;
+}
+
+.hero-text h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, #fff, var(--accent-color));
+    -webkit-text-fill-color: transparent;
+}
+
+/* Mentor Image Logic */
+.mentor-wrapper {
+    position: relative;
+    height: 450px;
+}
+
+.mentor-img {
+    position: absolute;
+    width: 300px;
+    filter: drop-shadow(0 10px 30px rgba(56, 189, 248, 0.2));
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.mentor1 { z-index: 2; left: 5%; bottom: 0; }
+
+/* Course Cards (Glassmorphism) */
+.course-card {
+    background: var(--glass-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.course-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--accent-color);
+    border: none;
+    color: #0f172a;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #7dd3fc;
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+.btn-outline-light {
+    border-radius: 14px;
+    padding: 14px 32px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.price-tag {
+    font-size: 1.3rem;
+    color: #4ade80;
+    letter-spacing: 0.5px;
+}
